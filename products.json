@@ -2,7 +2,7 @@
   {
     "id": "cucumber",
     "name": "خيار",
-    "price": 1250,
+    "price": 1000,
     "cat": "veg",
     "emoji": "🥒",
     "image": "images/cucumber-1785117845595.jpg",
@@ -26,7 +26,7 @@
   {
     "id": "eggplant",
     "name": "باذنجان",
-    "price": 1500,
+    "price": 1000,
     "cat": "veg",
     "emoji": "🍆",
     "image": "images/eggplant-1785117873353.jpg",
@@ -134,7 +134,7 @@
     "unit": "كغم",
     "visible": true,
     "order": 13,
-    "soldOut": true
+    "soldOut": false
   },
   {
     "id": "lobia",
@@ -156,7 +156,8 @@
     "image": "images/bamia-1785118344047.jpg",
     "unit": "كغم",
     "visible": true,
-    "order": 15
+    "order": 15,
+    "soldOut": true
   },
   {
     "id": "carrot",
@@ -194,7 +195,7 @@
   {
     "id": "banana",
     "name": "موز",
-    "price": 2500,
+    "price": 2000,
     "cat": "fruit",
     "emoji": "🍌",
     "image": "images/banana-1785118460886.jpg",
@@ -208,7 +209,7 @@
   {
     "id": "orange",
     "name": "برتقال مصري",
-    "price": 2500,
+    "price": 1000,
     "cat": "fruit",
     "emoji": "🍊",
     "image": "images/orange-1785118528910.jpg",
@@ -329,7 +330,7 @@
   {
     "id": "p1794637258617",
     "name": "برتقال مرتقال تركي",
-    "price": 2000,
+    "price": 1500,
     "cat": "fruit",
     "unit": "كغم",
     "emoji": "🍊",
@@ -340,8 +341,8 @@
   },
   {
     "id": "p1794637275648",
-    "name": "برتقال برتقال ايراني",
-    "price": 1000,
+    "name": "برتقال برتقال عراقي",
+    "price": 1500,
     "cat": "fruit",
     "unit": "كغم",
     "emoji": "🍊",
